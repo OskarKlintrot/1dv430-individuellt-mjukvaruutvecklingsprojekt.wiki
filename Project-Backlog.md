@@ -7,5 +7,5 @@
 |5|Sätt upp en databas åt projektet| | |
 |6|Ta fram ett grafiskt gränssnitt som kommunicerar med databasen| | |
 |7|Skriv kravspecifikationen| | |
-|8|Strukturera Wikin|Färdigt| |
+|8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
