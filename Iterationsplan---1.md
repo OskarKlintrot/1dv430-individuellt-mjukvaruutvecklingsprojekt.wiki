@@ -20,6 +20,7 @@ Den erfarenhet som tas med till detta projekt är att inte slarva med dokumentat
 |Strukturera Wikin|Klart|0,5|0,5|
 |Första utkast för projektvisionen|Klart|1|1|
 |Dokumentation|Påbörjad|1|2|
-| |Summa|4.5|7.5|
-| |Tid sedan föregående iteration| |N/A|
-| |Tid totalt i projektet| |7.5|
+|…|…|…|…|
+|Summa| |4.5|7.5|
+|Tid sedan föregående iteration| | |N/A|
+|Tid totalt i projektet| | |7.5|
