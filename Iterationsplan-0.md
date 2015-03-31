@@ -14,7 +14,7 @@
 ## Tidsrapport
 |PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |---|-------|------|----------:|----------:|
-|1|Färdigställ projektvisionen|Pågående|2| |
+|1|Färdigställ projektvisionen|Färdigt|2|1|
 |8|Fortsätt strukturera Wikin|Pågående|1|2|
 |…|…|…|…|…|
 | |Summa| | | |
