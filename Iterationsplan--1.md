@@ -1,4 +1,4 @@
-## Tillbakablick på iteration -1, kursuppstart
+_Tillbakablick på iteration -1, kursuppstart_
 Första veckans arbete bestod i att lägga upp en struktur för Wikin och att påbörja projektvisionen så att handledarna kan dela upp deltagarna i kursen i grupper. Minst tre (3) gamla post mortems skulle läsas igen om reflekteras kring
 
 ### Strukturera upp Wiki
