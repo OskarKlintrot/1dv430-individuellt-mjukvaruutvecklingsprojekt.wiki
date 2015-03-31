@@ -1,4 +1,3 @@
-## Iterationsplan 0
 |PB |Uppgift|Status|Skattad tid|
 |---|-------|------|----------:|
 |2|Fortsätt med research kring att kommunicera med Arduino med Windows Forms|Pågående|2|
