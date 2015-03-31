@@ -1,4 +1,3 @@
-# Projektvision
 ## Bakgrund och problembeskrivning
 I dagsläget finns bra och stabila styrsystem för fastigheter som går att koppla upp mot internet. Problemet är att de är väldigt dyra och många gånger saknas möjlighet att logga vad som har hänt i systemet, till exempel temperatur och när element har satts igång. Detta projekt syftar till att ta fram en enkel grundmodell när det gäller hårdvaran och loggningen och att ta fram en mer omfattande modell när det kommer till själva gränssnittet för styrsystemet.
 ## Teknik
