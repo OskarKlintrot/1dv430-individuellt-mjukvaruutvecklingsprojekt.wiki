@@ -7,6 +7,17 @@
 |3|Skriv en första Hello World-applikation som kommunicerar med databasen| |3|
 |1|Färdigställ projektvisionen|Pågående|2|
 |7|Påbörja kravspecifikationen| |1|
+|8|Fortsätt strukturera Wikin| |1|
 |9|Skriv iterationsplan 1| |1|
 |…|…|…|…|
 | |Summa| |15|
+
+## Tidsrapport
+|PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|---|-------|------|----------:|----------:|
+|1|Färdigställ projektvisionen|Pågående|2| |
+|8|Fortsätt strukturera Wikin|Pågående|1|2|
+|…|…|…|…|…|
+| |Summa| | | |
+| |Tid sedan föregående iteration| | |7.5|
+| |Tid totalt i projektet| | | |
