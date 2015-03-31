@@ -11,13 +11,13 @@ Projektvisionen påbörjades och skrevs klart tillräckligt långt för att kurs
 ### Läsa igenom minst 3 gamla post mortems
 Efter att ha skummat igenom ett flera post mortems så sticker dokumentationen ut som något överlag positivt. Flera har varit noga med dokumentationen, planerna, back log, tidsrapportering med mera och sett det som en god hjälp på vägen. Många andra kursdeltagare har skrivit om att de har slarvat med tidigare nämna delar men tror att de hade haft hjälp av dito för att strukturera upp arbetet. Någon enstaka har känt att allt (digitalt) pappersarbete har snarare varit en onödig belastning snarare än något positivt. Denna kursdeltagaren har dock skrivit att det som skulle göras skrevs in mer eller mindre direkt innan det utfördes snarare än att ha haft en tydlig plan i förväg att arbeta mot.
 
-Den erfarenhet som tas med till detta projekt är att inte slarva med dokumentationen utan att ha en bra och tydlig iterationsplan klar veckan innan iterationen påbörjas och kontinuerligt arbeta med dokumentationen och back loggen för att strukturera upp arbetet och i förväg veta vad som ska göras respektive vecka. 
+Den erfarenhet som tas med till detta projekt är att inte slarva med dokumentationen utan att ha en bra och tydlig iterationsplan klar veckan innan iterationen påbörjas och kontinuerligt arbeta med dokumentationen och back loggen för att strukturera upp arbetet och i förväg veta vad som ska göras respektive vecka. Ett försök till att använda tidsloggningappen Toggl kommer att göras för att logga tiden som läggs på projektet.
 
 ## Tidsrapport
 |Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |-------|------|----------:|----------:|
 |Research för projektvisionen|Påbörjad|2|4|
-|Strukturera Wikin|Klart|0,5|0,5|
+|Strukturera Wikin|Klart|0.5|0.5|
 |Första utkast för projektvisionen|Klart|1|1|
 |Dokumentation|Påbörjad|1|2|
 |…|…|…|…|
