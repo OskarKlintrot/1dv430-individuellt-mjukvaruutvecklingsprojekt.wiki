@@ -8,3 +8,4 @@
 |6|Ta fram ett grafiskt gränssnitt som kommunicerar med databasen| | |
 |7|Skriv kravspecifikationen| | |
 |8|Strukturera Wikin|Färdigt| |
+|9|Håll dokumentationen uppdaterad|Kontinuerligt| |
