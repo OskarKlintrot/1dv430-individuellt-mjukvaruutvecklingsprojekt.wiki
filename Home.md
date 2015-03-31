@@ -6,7 +6,7 @@
 * Ordlista (frivillig)
 
 ## Project Backlog
-* [Project Backlog](Project-Backlog]
+* [Project Backlog](Project-Backlog)
 
 ## Iterationsplaner (Sprint Backlogs)
 * [Iteration -1](Iterationsplan-minus-1)
