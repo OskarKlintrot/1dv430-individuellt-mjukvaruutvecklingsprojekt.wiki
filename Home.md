@@ -5,6 +5,9 @@
 * Risklista (frivillig)
 * Ordlista (frivillig)
 
+## Project Backlog
+* [Project Backlog](Project-Backlog]
+
 ## Iterationsplaner (Sprint Backlogs)
 * [Iteration -1](Iterationsplan-minus-1)
 * [Iteration 0](Iterationsplan-0)
@@ -14,6 +17,8 @@
 
 ## Tidsrapporter
 * Sammanställning av tidsrapporter
+* [Tidsrapport Iteration -1](https://github.com/1dv430/oklib08-project/wiki/Iterationsplan-minus-1#tidsrapport)
+* Tidsrapport Iteration 0
 * Tidsrapport Iteration 1
 * ...
 * Tidsrapport Iteration 8
@@ -23,7 +28,7 @@
 * Testrapport
 
 ## Applikationen
-* Källkod
+* [Källkod](https://github.com/1dv430/oklib08-project)
 * Körbar version av applikationen
 * Arkitektur och systemdesign
 * Demonstrationsfilm
