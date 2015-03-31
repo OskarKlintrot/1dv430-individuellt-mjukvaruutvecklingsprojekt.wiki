@@ -1,5 +1,20 @@
 ## Bakgrund och problembeskrivning
 I dagsläget finns bra och stabila styrsystem för fastigheter som går att koppla upp mot internet. Problemet är att de är väldigt dyra och många gånger saknas möjlighet att logga vad som har hänt i systemet, till exempel temperatur och när element har satts igång. Detta projekt syftar till att ta fram en enkel grundmodell när det gäller hårdvaran och loggningen och att ta fram en mer omfattande modell när det kommer till själva gränssnittet för styrsystemet.
+
+## Baskrav
+* Temperaturen ska gå att övervaka lokalt på en kiosk och på distans via webben
+* Temperaturen ska loggas över tid
+* Diagram över temperaturen ska finnas tillgängliga
+* Systemet ska vara så enkelt att använda att även användare utan någon datorvana ska klara av att hantera gränssnittet
+* Gränssnittet ska se "analogt" ut med knappar och lampor
+* Gränssnittet ska presentera en layout över byggnaden där det tydligt ska visas i vilka rum som värmen är på
+* Vid omstart efter spänningsbortfall ska tidigare inställningar över vilka rum där värmen ska vara på vara sparade
+
+## Slutanvändare
+Projektet syftar till att ta fram en grundläggande modell som sedan ska skalas upp till flera olika temperaturnoder och flera funktioner ska läggas till, som möjlighet till timer och synkronisering med Google Calendar, för att sedan levereras till en kyrka i Moheda där den ska reglera värmen.
+
+## Liknande system
+
 ## Teknik
 Med hjälp av mikrokontrollerkortet Arduino och ett antal temperaturnoder går det att få avläsning av temperaturen i en fastighet men web serverns funktionaliteter är väldigt begränsade. Den räcker ungefär till ett api, och dessutom krävs ett extra påbyggnadskort. När Windows 10 släpps till sommaren ska det gå att köra Windows 10 på Raspberry Pi 2, vilket förhoppningsvis innebär att man kan köra en .net-server och mssql-databas på den. Detta skulle göra det möjligt att bygga ett billigt, enkelt och litet styrsystem för att sköta värmen i en fastighet.
 
