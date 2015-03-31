@@ -1,5 +1,5 @@
-|Nr|Uppgift|Status|Kommentar|
-|-|-------|------|---------|
+|Nr |Uppgift|Status|Kommentar|
+|---|-------|------|---------|
 |1|Färdigställ projektvisionen|Pågående| |
 |2|Upprätta kommunikation mellan Arduino och Windows-miljö| |Exekverbart program|
 |3|Prototyp som kommunicerar med en databas| |Exekverbart program|
