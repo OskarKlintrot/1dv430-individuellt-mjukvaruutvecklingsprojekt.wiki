@@ -14,13 +14,13 @@ Efter att ha skummat igenom ett flera post mortems så sticker dokumentationen u
 Den erfarenhet som tas med till detta projekt är att inte slarva med dokumentationen utan att ha en bra och tydlig iterationsplan klar veckan innan iterationen påbörjas och kontinuerligt arbeta med dokumentationen och back loggen för att strukturera upp arbetet och i förväg veta vad som ska göras respektive vecka. Ett försök till att använda tidsloggningappen Toggl kommer att göras för att logga tiden som läggs på projektet.
 
 ## Tidsrapport
-|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
-|-------|------|----------:|----------:|
-|Research för projektvisionen|Påbörjad|2|4|
-|Strukturera Wikin|Klart|0.5|0.5|
-|Första utkast för projektvisionen|Klart|1|1|
-|Dokumentation|Påbörjad|1|2|
-|…|…|…|…|
-|Summa| |4.5|7.5|
-|Tid sedan föregående iteration| | |N/A|
-|Tid totalt i projektet| | |7.5|
+|PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|---|-------|------|----------:|----------:|
+|1|Research för projektvisionen|Påbörjad|2|4|
+|8|Strukturera Wikin|Klart|0.5|0.5|
+|1|Första utkast för projektvisionen|Klart|1|1|
+|9|Dokumentation|Påbörjad|1|2|
+|…|…|…|…|…|
+| |Summa| |4.5|7.5|
+| |Tid sedan föregående iteration| | |N/A|
+| |Tid totalt i projektet| | |7.5|
