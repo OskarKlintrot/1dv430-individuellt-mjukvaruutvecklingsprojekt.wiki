@@ -1,10 +1,10 @@
-|Uppgift|Status|Kommentar|
-|-------|------|---------|
-|Färdigställ projektvisionen|Pågående| |
-|Upprätta kommunikation mellan Arduino och Windows-miljö| |Exekverbart program|
-|Prototyp som kommunicerar med en databas| |Exekverbart program|
-|Installera MSSQL| | |
-|Sätt upp en databas åt projektet| | |
-|Ta fram ett grafiskt gränssnitt som kommunicerar med databasen| | |
-|Skriv kravspecifikationen| | |
-|Strukturera Wikin|Färdigt| |
+| |Uppgift|Status|Kommentar|
+|-|-------|------|---------|
+|1|Färdigställ projektvisionen|Pågående| |
+|2|Upprätta kommunikation mellan Arduino och Windows-miljö| |Exekverbart program|
+|3|Prototyp som kommunicerar med en databas| |Exekverbart program|
+|4|Installera MSSQL| | |
+|5|Sätt upp en databas åt projektet| | |
+|6|Ta fram ett grafiskt gränssnitt som kommunicerar med databasen| | |
+|7|Skriv kravspecifikationen| | |
+|8|Strukturera Wikin|Färdigt| |
