@@ -32,3 +32,9 @@
 * Körbar version av applikationen
 * Arkitektur och systemdesign
 * Demonstrationsfilm
+
+***
+
+## Referat
+* [Tobias Ohlsson: Erfarenheter från studentprojekt](Erfarenheter från studentprojekt)
+* Handelshögskolan: Entreprenörskap – konsten att se möjligheter
