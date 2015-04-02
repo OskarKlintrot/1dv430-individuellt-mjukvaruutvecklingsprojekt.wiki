@@ -9,3 +9,4 @@
 |7|Skriv kravspecifikationen| | |
 |8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
+|10|Automatisera testning i Visual Studio| | |
