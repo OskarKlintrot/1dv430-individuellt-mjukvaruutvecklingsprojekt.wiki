@@ -1,6 +1,6 @@
 |PB |Uppgift|Status|Skattad tid|
 |---|-------|------|----------:|
-|2.1|Skapa ett enkelt Arduino-program som skickar över värden seriellt| |1|
+|2.1|Skapa ett enkelt Arduino-program som skickar över värden seriellt och kan ta emot värden seriellt| |1|
 |2.2|Fortsätt med research kring att kommunicera med Arduino med Windows Forms|Pågående|2|
 |2.3|Skriv en första Hello World-applikation som kommunicerar med Arduino| |3|
 |4-5|Installera MSSQL och sätt upp en databas åt projektet| |3|
