@@ -17,7 +17,7 @@
 |1|Färdigställ projektvisionen|Färdigt|2|1|
 |8|Fortsätt strukturera Wikin|Pågående|1|2|
 |-|Sätt upp tidsloggning i Toggl|Färdigt|0.5|0.5|
-|2.1|Skapa ett enkelt Arduino-program som skickar över värden seriellt|Pågående|2|2|
+|2.1|Skapa ett enkelt Arduino-program som skickar över värden seriellt|Pågående|2|-|
 |…|…|…|…|…|
 | |Summa| | | |
 | |Tid sedan föregående iteration| | |7.5|
