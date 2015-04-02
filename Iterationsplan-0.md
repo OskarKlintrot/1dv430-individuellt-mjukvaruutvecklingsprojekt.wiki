@@ -10,7 +10,7 @@
 |8|Fortsätt strukturera Wikin| |1|
 |9|Skriv iterationsplan 1| |1|
 |…|…|…|…|
-| |Summa| |15|
+| |Summa| |17|
 
 ## Tidsrapport
 |PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
