@@ -4,7 +4,7 @@
 |2.2|Fortsätt med research kring att kommunicera med Arduino med Windows Forms|Pågående|2|
 |2.3|Skriv en första Hello World-applikation som kommunicerar med Arduino| |3|
 |4-5|Installera MSSQL och sätt upp en databas åt projektet| |3|
-|3|Skriv en första Hello World-applikation som kommunicerar med databasen| |3|
+|3|Bygg ut Windows Forms-applikationen så den kommunicerar med databasen| |3|
 |1|Färdigställ projektvisionen|Pågående|2|
 |7|Påbörja kravspecifikationen| |1|
 |8|Fortsätt strukturera Wikin| |1|
