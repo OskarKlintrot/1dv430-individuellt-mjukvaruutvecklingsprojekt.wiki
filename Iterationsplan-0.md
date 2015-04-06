@@ -26,9 +26,9 @@
 |7|Påbörja kravspecifikationen|Ej påbörjad|1|
 |9|Skriv iterationsplan 1 och reflektera kring iteration 0|Färdigt|1|1|
 |…|…|…|…|…|
-| |Summa| |16.5|14.5|
+| |Summa| |16.5|13.5|
 | |Tid sedan föregående iteration| | |7.5|
-| |Tid totalt i projektet| | |22|
+| |Tid totalt i projektet| | |21|
 
 ## Reflektion kring iteration 0
 Den stora delen av veckans iteration har varit att få igång de olika delarna, en stor del av tiden har lagts på att få igång en utvecklingsmiljö för Arduino, installera en MSSQL Server och börja skapa en WinForms-applikation. När allt har varit igång har dock utvecklingen flutit på och en första prototyp som kommunicerar fram och tillbaka med Arduino har skapats. Nästa iteration kommer till största delen att kretsa kring att få igång (C)RU(D)-funktionalitet för WinForms-applikationen så att data från Arduino sparas ner i en databas och att värden från databasen i sin tur kan påverka Arduino. Ett första steg är att en (1) (slumpad) temperatur ska sparas ner i en tabell och värden från en tabell ska läsas av och utifrån avläst värde ska en (1) lysdiod tändas eller släckas på Arduino. Värdet är en bit som motsvarar om ett värmen i ett rum ska vara till eller från och lysdioden motsvarar således ett element.
