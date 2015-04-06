@@ -2,11 +2,11 @@
 |---|-------|------|----------:|
 |8|Fortsätt strukturera Wikin|Pågående|1|
 |3|Bygg ut Windows Forms-applikationen så den kommunicerar med databasen|Pågående|4|
-|3|Refaktorera koden i WinForms-applikationen så att den är uppbyggd enligt 5-lagers principen|Ej påbörjad|3|
-|3|Research kring automatisera testning av WinForms-applikationen|Ej påbörjad|2|
-|3|Skriv/automatisera testning av WinForms-applikationen|Ej påbörjad|3|
-|7|Påbörja kravspecifikationen|Ej påbörjad|1|
-|9|Skriv iterationsplan 2|Ej påbörjad|1|
+|3|Refaktorera koden i WinForms-applikationen så att den är uppbyggd enligt 5-lagers principen| |3|
+|3|Research kring automatisera testning av WinForms-applikationen| |2|
+|3|Skriv/automatisera testning av WinForms-applikationen| |3|
+|7|Påbörja kravspecifikationen| |1|
+|9|Skriv iterationsplan 2| |1|
 |…|…|…|…|
 | |Summa| |15|
 
