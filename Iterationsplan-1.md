@@ -15,5 +15,5 @@
 |---|-------|------|----------:|----------:|
 |…|…|…|…|…|
 | |Summa| | | |
-| |Tid sedan föregående iteration| | |22|
+| |Tid sedan föregående iteration| | |21|
 | |Tid totalt i projektet| | | |
