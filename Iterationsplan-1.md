@@ -6,7 +6,7 @@
 |3|Research kring automatisera testning av WinForms-applikationen| |2|
 |3|Skriv/automatisera testning av WinForms-applikationen| |3|
 |7|Påbörja kravspecifikationen| |1|
-|9|Skriv iterationsplan 2| |1|
+|9|Skriv iterationsplan 2 och reflektera kring iteration 1| |1|
 |…|…|…|…|
 | |Summa| |15|
 
