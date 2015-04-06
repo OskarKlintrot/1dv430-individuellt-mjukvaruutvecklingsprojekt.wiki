@@ -13,7 +13,6 @@
 ## Tidsrapport
 |PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |---|-------|------|----------:|----------:|
-
 |…|…|…|…|…|
 | |Summa| | | |
 | |Tid sedan föregående iteration| | |22|
