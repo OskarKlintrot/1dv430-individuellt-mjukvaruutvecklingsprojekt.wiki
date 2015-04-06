@@ -8,7 +8,7 @@
 |1|Färdigställ projektvisionen|Pågående|2|
 |7|Påbörja kravspecifikationen| |1|
 |8|Fortsätt strukturera Wikin| |1|
-|9|Skriv iterationsplan 1| |1|
+|9|Skriv iterationsplan 1 och reflektera kring iteration 0| |1|
 |…|…|…|…|
 | |Summa| |17|
 
