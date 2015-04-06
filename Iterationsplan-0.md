@@ -26,6 +26,6 @@
 |7|Påbörja kravspecifikationen|Ej påbörjad|1|
 |9|Skriv iterationsplan 1|Färdigt|1|1|
 |…|…|…|…|…|
-| |Summa| |16,5|14,5|
+| |Summa| |16.5|14.5|
 | |Tid sedan föregående iteration| | |7.5|
 | |Tid totalt i projektet| | |22|
