@@ -1,1 +1,1 @@
-Oskar Klintrot
+Oskar Klintrot, Klintans Fulhack AB
