@@ -10,3 +10,4 @@
 |8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
 |10|Automatisera testning i Visual Studio| | |
+|11|Se till att klassen som kommunicerar med Arduino implementeras enligt singleton pattern| | |
