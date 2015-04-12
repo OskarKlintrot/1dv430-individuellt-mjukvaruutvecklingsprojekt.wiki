@@ -5,7 +5,8 @@
 |3|Prototyp som kommunicerar med en databas|Färdigt|Exekverbart program|
 |4|Installera MSSQL|Färdigt| |
 |5|Sätt upp en databas åt projektet|Färdigt| |
-|6|Ta fram ett grafiskt gränssnitt som kommunicerar med databasen| |Webbaserat|
+|6|Ta fram en webb-applikation som kommunicerar med databasen| | |
+|13|Ta fram ett grafiskt gränssnitt till ovanstående webb-appliaktion| | |
 |7|Skriv kravspecifikationen| | |
 |8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
