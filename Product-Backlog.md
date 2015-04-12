@@ -2,7 +2,7 @@
 |---|-------|------|---------|
 |1|Färdigställ projektvisionen|Färdigt| |
 |2|Upprätta kommunikation mellan Arduino och Windows-miljö|Färdigt|Exekverbart program|
-|3|Prototyp som kommunicerar med en databas| |Exekverbart program|
+|3|Prototyp som kommunicerar med en databas|Färdigt|Exekverbart program|
 |4|Installera MSSQL|Färdigt| |
 |5|Sätt upp en databas åt projektet|Färdigt| |
 |6|Ta fram ett grafiskt gränssnitt som kommunicerar med databasen| |Webbaserat|
@@ -10,4 +10,4 @@
 |8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
 |10|Automatisera testning i Visual Studio| | |
-|11|Se till att klassen som kommunicerar med Arduino implementeras enligt singleton pattern| | |
+|11|Se till att klassen som kommunicerar med Arduino implementeras enligt singleton pattern|Färdigt| |
