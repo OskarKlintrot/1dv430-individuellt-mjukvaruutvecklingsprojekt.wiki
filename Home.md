@@ -5,8 +5,8 @@
 * Risklista (frivillig)
 * Ordlista (frivillig)
 
-## Project Backlog
-* [Project Backlog](Project-Backlog)
+## Product Backlog
+* [Product Backlog](Product-Backlog)
 
 ## Iterationsplaner (Sprint Backlogs)
 * [Iteration -1](Iterationsplan-minus-1)
