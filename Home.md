@@ -28,6 +28,7 @@
 * Tidsrapport Iteration 8
 
 ## Testning
+* [Buggar](Bugs)
 * Testspecifikation
 * Testrapport
 
