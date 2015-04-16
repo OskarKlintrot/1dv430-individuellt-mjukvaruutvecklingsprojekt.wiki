@@ -13,3 +13,5 @@
 |10|Automatisera testning i Visual Studio| | |
 |11|Se till att klassen som kommunicerar med Arduino implementeras enligt singleton pattern|Färdigt| |
 |12|Gör WPF-applikation "touch-vänlig"| | |
+|13|Lägg till en varning om Arduino inte kommunicerar med databasen| |En sproc från webbapplikationer som kollar om allt är avstängt och en timer i WPF-appen som kontrollerar att Arduino sänder över värden|
+|14|Bekräfta från Arduino vilket läge som är satt| | |
