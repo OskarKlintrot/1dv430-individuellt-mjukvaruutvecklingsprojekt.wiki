@@ -15,3 +15,4 @@
 |12|Gör WPF-applikation "touch-vänlig"| | |
 |13|Lägg till en varning om Arduino inte kommunicerar med databasen| |En sproc från webbapplikationer som kollar om allt är avstängt och en timer i WPF-appen som kontrollerar att Arduino sänder över värden|
 |14|Bekräfta från Arduino vilket läge som är satt| | |
+|15|Bygg ut hårdvarudelen till att omfatta 7 kanaler| | |
