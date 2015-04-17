@@ -1,5 +1,5 @@
 |PB |Uppgift|Status|Skattad tid|
-|---|-------|------|----------:|
+|--------|-------|------|----------:|
 |8|Fortsätt strukturera Wikin|Pågående|1|
 |3, 11|Porta koden till WPF och refaktorera koden i så att den är uppbyggd enligt 5-lagers principen| |3|
 |3|Bygg ut WPF-applikationen så den kommunicerar med databasen|Pågående|4|
