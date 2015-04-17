@@ -13,3 +13,4 @@
 | 2  | Ett meddelande ska presenteras då användaren gör ändringar i webb-applikationen | Implementerat | |
 | 3  | WPF-applikationen ska vara "touch-vänlig" | | |
 | 4  | Systemet ska klara av 7 kanaler | | |
+| 5  | Det ska gå att se historik i webb-appen | | |
