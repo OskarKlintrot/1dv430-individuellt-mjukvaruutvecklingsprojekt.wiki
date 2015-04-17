@@ -1,9 +1,6 @@
 * Postmortem - Slutrapport
 * [Projektvision](Projektvision)
-* Kravspecifikation (Project Backlog)
-* Projektplan (frivillig)
-* Risklista (frivillig)
-* Ordlista (frivillig)
+* [Kravspecifikation](Kravspecifikation)
 
 ## Product Backlog
 * [Product Backlog](Product-Backlog)
@@ -29,8 +26,8 @@
 
 ## Testning
 * [Buggar](Bugs)
-* Testspecifikation
-* Testrapport
+* [Testspecifikation](Testspecifikation)
+* [Testrapport](Testrapport)
 
 ## Applikationen
 * [Källkod](https://github.com/1dv430/oklib08-project)
@@ -42,4 +39,4 @@
 
 ## Referat
 * [Tobias Ohlsson: Erfarenheter från studentprojekt](Erfarenheter från studentprojekt)
-* Handelshögskolan: Entreprenörskap – konsten att se möjligheter
+* [Handelshögskolan: Entreprenörskap – konsten att se möjligheter](Entreprenörskap – konsten att se möjligheter)
