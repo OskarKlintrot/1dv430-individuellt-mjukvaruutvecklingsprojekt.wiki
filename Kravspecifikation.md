@@ -1,7 +1,7 @@
 ## Högriskkrav
 |Nr|Beskrivning|Status|Kommentar|
 |--|-----------|------|--------:|
-
+|Nr|Beskrivning|Status|Kommentar|
 
 
 
