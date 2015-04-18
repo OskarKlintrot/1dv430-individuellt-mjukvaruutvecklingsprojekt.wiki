@@ -27,7 +27,7 @@
 ## Testning
 * [Buggar](Bugs)
 * [Testspecifikation](Testspecifikation)
-* [Testrapport](Testrapport)
+* [Testrapport](Testspecifikation#testrapport)
 
 ## Applikationen
 * [Källkod](https://github.com/1dv430/oklib08-project)
