@@ -1,7 +1,7 @@
 ## Testfall
 ### Desktop
 | Test | Beskrivning | Önskat utfall | Kommentar | Aktuellt |
-|----|:--------------|---------------|-----------|----------|
+|----|:--------------|---------------|-----------|:--------:|
 | 1  | Vid klick på "Start" ska kommunikationen med Arduino startas och bekräftas visuellt | Kommunikationen startar. En bekräftelse på att allt fungerar visas, exempelvis genom att avlästa värden skrivs ut | | X |
 | 1b | Avlästa värden ska sparas i databasen | Värdena sparas i databasen | | X |
 | 2  | Vid klick på "Stop" ska kommunikation med Arduino avbrytas och bekräftas visuellt | Kommunikationen stoppas. Avlästa värden upphör att skrivas ut och det ska gå att starta kommunikationen igen. | | X |
@@ -15,8 +15,8 @@
 | 10 | | | | - |
 
 ### Webb
-| Test | Beskrivning | Önskat utfall | Kommentar |
-|------|:------------|---------------|-----------|
+| Test | Beskrivning | Önskat utfall | Kommentar | Aktuellt |
+|------|:------------|---------------|-----------|:--------:|
 | 1  | Till varje rum ska aktuell temperatur presenteras | Temperaturen presenteras | | X |
 | 2  | Det ska finnas en knapp som växlar mellan att sätta på och stänga av temperaturen i aktuellt rum | Värdet i databasen uppdateras. Användaren informeras om att värmen har satts på, alternativt stängts av. | | X |
 | 3  | | | | - |
