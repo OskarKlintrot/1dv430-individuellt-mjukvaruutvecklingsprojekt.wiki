@@ -16,10 +16,10 @@
 
 ## Tidsrapporter
 * Sammanställning av tidsrapporter
-* [Tidsrapport Iteration -1](https://github.com/1dv430/oklib08-project/wiki/Iterationsplan-minus-1#tidsrapport)
-* [Tidsrapport Iteration 0](https://github.com/1dv430/oklib08-project/wiki/Iterationsplan-0#tidsrapport)
-* [Tidsrapport Iteration 1](https://github.com/1dv430/oklib08-project/wiki/Iterationsplan-1#tidsrapport)
-* [Tidsrapport Iteration 2](https://github.com/1dv430/oklib08-project/wiki/Iterationsplan-2#tidsrapport)
+* [Tidsrapport Iteration -1](Iterationsplan-minus-1#tidsrapport)
+* [Tidsrapport Iteration 0](Iterationsplan-0#tidsrapport)
+* [Tidsrapport Iteration 1](Iterationsplan-1#tidsrapport)
+* [Tidsrapport Iteration 2](Iterationsplan-2#tidsrapport)
 * Tidsrapport Iteration 3
 * ...
 * Tidsrapport Iteration 8
