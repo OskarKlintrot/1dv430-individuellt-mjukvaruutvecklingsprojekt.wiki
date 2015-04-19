@@ -5,12 +5,12 @@
 |3|Prototyp som kommunicerar med en databas|Färdigt|Exekverbart program|
 |4|Installera MSSQL|Färdigt| |
 |5|Sätt upp en databas åt projektet|Färdigt| |
-|6|Ta fram en webb-applikation som kommunicerar med databasen| | |
+|6|Ta fram en webb-applikation som kommunicerar med databasen|Påbörjad| |
 |13|Ta fram ett grafiskt gränssnitt till ovanstående webb-appliaktion| | |
-|7|Skriv kravspecifikationen| | |
+|7|Skriv kravspecifikationen|Färdigt| |
 |8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
-|10|Automatisera testning i Visual Studio| | |
+~~|10|Automatisera testning i Visual Studio|Övergivet| |~~
 |11|Se till att klassen som kommunicerar med Arduino implementeras enligt singleton pattern|Färdigt| |
 |12|Gör WPF-applikation "touch-vänlig"| | |
 |13|Lägg till en varning om Arduino inte kommunicerar med databasen| |En sproc från webbapplikationer som kollar om allt är avstängt och en timer i WPF-appen som kontrollerar att Arduino sänder över värden|
