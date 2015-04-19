@@ -10,7 +10,8 @@
 * [Iteration 0](Iterationsplan-0)
 * [Iteration 1](Iterationsplan-1)
 * [Iteration 2](Iterationsplan-2)
-* Iteration 3
+* [Iteration 3](Iterationsplan-3)
+* Iteration 4
 * ...
 * Iteration 8
 
@@ -20,7 +21,8 @@
 * [Tidsrapport Iteration 0](Iterationsplan-0#tidsrapport)
 * [Tidsrapport Iteration 1](Iterationsplan-1#tidsrapport)
 * [Tidsrapport Iteration 2](Iterationsplan-2#tidsrapport)
-* Tidsrapport Iteration 3
+* [Tidsrapport Iteration 3](Iterationsplan-3#tidsrapport)
+* Tidsrapport Iteration 4
 * ...
 * Tidsrapport Iteration 8
 
