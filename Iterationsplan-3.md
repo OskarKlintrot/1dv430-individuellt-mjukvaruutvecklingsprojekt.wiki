@@ -10,7 +10,7 @@
 |9|Skriv iterationsplan 3 och reflektera kring iteration 2| |1| |
 |…|…|…|…|…|
 | |Summa| | | |
-| |Tid sedan föregående iteration| | |33.5|
+| |Tid sedan föregående iteration| | |46|
 | |Tid totalt i projektet| | | |
 
 ## Reflektion kring iteration 3
