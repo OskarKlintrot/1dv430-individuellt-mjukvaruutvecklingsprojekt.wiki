@@ -17,3 +17,4 @@
 |14|Bekräfta från Arduino vilket läge som är satt| | |
 |15|Bygg ut applikationen till att omfatta 7 kanaler| | |
 |16|Skriv och utför testfall|Kontinuerligt| |
+|17|Skapa en inloggning| |ASP.NET Identity|
