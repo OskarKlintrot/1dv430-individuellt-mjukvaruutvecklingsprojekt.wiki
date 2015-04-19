@@ -8,7 +8,7 @@
 |12|Gör WPF-applikationen "touch-vänlig"| |1|
 |17|Research kring inloggning i ASP.NET| |3|
 |…|…|…|…|
-| |Summa| |14|
+| |Summa| |15|
 
 ## Tidsrapport
 |PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
