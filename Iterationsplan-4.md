@@ -1,5 +1,5 @@
 |PB |Uppgift|Status|Skattad tid|
-|---|-------|------|----------:|
+|--:|-------|------|----------:|
 |8|Fortsätt strukturera Wikin|Pågående|0.5|
 |9|Skriv iterationsplan 5 och reflektera kring iteration 4| |1|
 |16|Fortsätta skriva testfall och testa applikationen minst 2 ggr| |0.5|
