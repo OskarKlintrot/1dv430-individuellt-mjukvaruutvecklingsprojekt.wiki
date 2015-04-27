@@ -21,3 +21,4 @@
 |18|Rensa bort alla MessageBox.Show i WPF appen och skicka istället ett mail vid fel för att förhindra att applikationen stoppar vid fel| | |
 |19|Spara inställningarna när man stänger desktop-appen| | |
 |20|Starta wpf-appen vid start av windows| | |
+|21|Visa historiska data i form av en graf| | |
