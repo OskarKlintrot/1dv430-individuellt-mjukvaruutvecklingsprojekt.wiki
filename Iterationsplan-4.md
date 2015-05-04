@@ -17,7 +17,7 @@
 |9|Skriv iterationsplan 5 och reflektera kring iteration 4| |1|1|
 |21|Visa historiska data i form av en graf| |5|5|
 |…|…|…|…|…|
-| |Summa| | | |
+| |Summa| | |15|
 | |Tid sedan föregående iteration| | |63.5|
 | |Tid totalt i projektet| | | |
 
