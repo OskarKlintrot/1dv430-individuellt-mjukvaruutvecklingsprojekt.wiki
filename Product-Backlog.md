@@ -22,3 +22,4 @@
 |19|Spara inställningarna när man stänger desktop-appen| | |
 |20|Starta wpf-appen vid start av windows| | |
 |21|Visa historiska data i form av en graf| | |
+|22|Vid borttagning av dubbletter, avrunda värden först| | |
