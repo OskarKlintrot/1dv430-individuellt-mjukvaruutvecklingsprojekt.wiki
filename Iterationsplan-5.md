@@ -13,10 +13,11 @@
 ## Tidsrapport
 |PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |---|-------|------|----------:|----------:|
-|9|Skriv iterationsplan 6 och reflektera kring iteration 5| |1| |
+|9|Skriv iterationsplan 6 och reflektera kring iteration 5| |1|1|
+|21|Skriv iterationsplan 6 och reflektera kring iteration 5| |6|13|
 |…|…|…|…|…|
-| |Summa| | | |
-| |Tid sedan föregående iteration| | |63.5|
+| |Summa| | |14|
+| |Tid sedan föregående iteration| | |77.5|
 | |Tid totalt i projektet| | | |
 
 ## Reflektion kring iteration 5
