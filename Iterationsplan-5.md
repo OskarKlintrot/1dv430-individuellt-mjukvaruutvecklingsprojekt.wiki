@@ -1,7 +1,7 @@
 |PB |Uppgift|Status|Skattad tid|
 |--:|-------|------|----------:|
 |8|Fortsätt strukturera Wikin|Pågående|0.5|
-|9|Skriv iterationsplan 5 och reflektera kring iteration 4| |1|
+|9|Skriv iterationsplan 6 och reflektera kring iteration 5| |1|
 |16|Fortsätta skriva testfall och testa applikationen minst 2 ggr| |0.5|
 |18|Rensa bort alla MessageBox.Show i WPF appen och skicka istället ett mail vid fel för att förhindra att applikationen stoppar vid fel| |3|
 |21|Visa historiska data i form av en graf| |6|
