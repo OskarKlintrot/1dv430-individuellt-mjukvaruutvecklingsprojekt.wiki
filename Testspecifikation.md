@@ -9,8 +9,8 @@
 | 4  | "Light on" tänder lampan på kanal 1 och första rummet i databasen uppdateras till att värmen ska vara på | Lampan tänds. Databasen uppdateras. | | X |
 | 5  | "Light off" släcker lampan på kanal 1 och första rummet i databasen uppdateras till att värmen ska vara av | Lampan släcks. Databasen uppdateras. | | X |
 | 6  | "Exit" avslutar programmet | Programmet avslutas | | X |
-| 7  | | | | - |
-| 8  | | | | - |
+| 7  | Värdena som kan ändras av användaren förblir sparade när användaren startar om applikationen | Värdena väljs automatiskt vid omstart av programmet | | X |
+| 8  | Programmet startar om automatiskt vid omstart av datorn, om användaren valt den inställningen | Applikationen startar automatiskt vid omstart av Windows | | X |
 | 9  | | | | - |
 | 10 | | | | - |
 
@@ -19,7 +19,7 @@
 |------|:------------|---------------|-----------|:--------:|
 | 1  | Till varje rum ska aktuell temperatur presenteras | Temperaturen presenteras | | X |
 | 2  | Det ska finnas en knapp som växlar mellan att sätta på och stänga av temperaturen i aktuellt rum | Värdet i databasen uppdateras. Användaren informeras om att värmen har satts på, alternativt stängts av. | | X |
-| 3  | | | | - |
+| 3  | Valda rum ska presenteras som linjer i en graf. Det ska gå att ändra datum och intervall | Datan presenteras i form av en graf | | X |
 | 4  | | | | - |
 | 5  | | | | - |
 | 6  | | | | - |
@@ -35,12 +35,14 @@
 |----|-------|-----------|
 | 1  | 2015-04-18 | |
 | 2  | 2015-04-21 | |
+| 3  | 2015-05-14 | |
 
 #### Resultat
 | Nr | Test | Önskat utfall | Kommentar |
 |----|------|---------------|-----------|
 | 1  | 1-6  | Ja | |
 | 2  | 1-6  | Ja | |
+| 3  | 1-8  | Ja | |
 
 ### Webb
 #### Datum
@@ -48,9 +50,11 @@
 |----|-------|-----------|
 | 1  | 2015-04-18 | |
 | 2  | 2015-04-23 | |
+| 3  | 2015-05-14 | |
 
 #### Resultat
 | Nr | Test | Önskat utfall | Kommentar |
 |----|------|---------------|-----------|
 | 1  | 1-2  | Ja | |
 | 2  | 1-2  | Ja | |
+| 3  | 1-3  | Ja | |
