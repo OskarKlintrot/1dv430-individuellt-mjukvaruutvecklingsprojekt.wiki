@@ -19,7 +19,7 @@
 |16|Skriv och utför testfall|Kontinuerligt| |
 |17|Skapa en inloggning| |ASP.NET Identity|
 |18|Rensa bort alla MessageBox.Show i WPF appen och skicka istället ett mail vid fel för att förhindra att applikationen stoppar vid fel| | |
-|19|Spara inställningarna när man stänger desktop-appen| | |
-|20|Starta wpf-appen vid start av windows| | |
-|21|Visa historiska data i form av en graf| | |
+|19|Spara inställningarna när man stänger desktop-appen|Färdigt| |
+|20|Starta wpf-appen vid start av windows|Färdigt| |
+|21|Visa historiska data i form av en graf|Färdigt| |
 |22|Vid borttagning av dubbletter, avrunda värden först| | |
