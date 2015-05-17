@@ -11,8 +11,15 @@
 ## Tidsrapport
 |PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |---|-------|------|----------:|----------:|
+|16|Fortsätta skriva testfall och testa applikationen minst 2 ggr| |0.5|0.5|
+|17|Skapa en inloggning med ASP.NET Identity|Pågående| |3|
+|21|Visa historiska data i form av en graf| |10|9|
+|19|Spara inställningarna när man stänger desktop-appen| |2|1.5|
+|20|Starta wpf-appen vid start av windows|Färdigt|2|1|
 |9|Skriv iterationsplan 7 och reflektera kring iteration 6| |1|1|
 |…|…|…|…|…|
-| |Summa| | |14|
+| |Summa| |16|16|
 | |Tid sedan föregående iteration| | |77.5|
-| |Tid totalt i projektet| | |77.5|
+| |Tid totalt i projektet| | |93.5|
+
+## Reflektion kring iteration 6
