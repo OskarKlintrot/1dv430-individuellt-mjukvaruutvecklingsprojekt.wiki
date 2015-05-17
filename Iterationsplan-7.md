@@ -4,9 +4,9 @@
 |9|Skriv iterationsplan 8 och reflektera kring iteration 7| |1|
 |16|Fortsätta skriva testfall och testa applikationen minst 2 ggr| |0.5|
 |17|Skapa en inloggning med ASP.NET Identity|Pågående|10|
-|13|Ta fram ett grafiskt gränssnitt till webb-applikationen| |8|
+|13|Ta fram ett grafiskt gränssnitt till applikationerna| |16|
 |…|…|…|…|
-| |Summa| |20|
+| |Summa| |28|
 
 ## Tidsrapport
 |PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
