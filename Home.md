@@ -14,7 +14,7 @@
 * [Iteration 4](Iterationsplan-4)
 * [Iteration 5](Iterationsplan-5)
 * [Iteration 6](Iterationsplan-6)
-* Iteration 7
+* [Iteration 7](Iterationsplan-7)
 * Iteration 8
 
 ## Tidsrapporter
@@ -27,7 +27,7 @@
 * [Tidsrapport Iteration 4](Iterationsplan-4#tidsrapport)
 * [Tidsrapport Iteration 5](Iterationsplan-5#tidsrapport)
 * [Tidsrapport Iteration 6](Iterationsplan-6#tidsrapport)
-* Tidsrapport Iteration 7
+* [Tidsrapport Iteration 7](Iterationsplan-7#tidsrapport)
 * Tidsrapport Iteration 8
 
 ## Testning
@@ -37,7 +37,7 @@
 
 ## Applikationen
 * [Källkod](https://github.com/1dv430/oklib08-project)
-* Körbar version av applikationen
+* [Körbar version av applikationen](heating.azurewebsites.net)
 * Arkitektur och systemdesign
 * Demonstrationsfilm
 
