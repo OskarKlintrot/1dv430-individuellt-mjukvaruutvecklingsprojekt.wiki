@@ -5,8 +5,9 @@
 |16|Fortsätta skriva testfall och testa applikationen minst 2 ggr| |0.5|
 |17|Skapa en inloggning med ASP.NET Identity|Pågående|10|
 |13|Ta fram ett grafiskt gränssnitt till applikationerna| |16|
+|  |Handledarmöte| |1|
 |…|…|…|…|
-| |Summa| |28|
+| |Summa| |29|
 
 ## Tidsrapport
 |PB|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
