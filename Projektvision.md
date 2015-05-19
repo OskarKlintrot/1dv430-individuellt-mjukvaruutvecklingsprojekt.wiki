@@ -38,3 +38,4 @@ Att använda seriell kommunikation är väldigt enkelt tack vare biblioteken til
 * Flera noder som kommunicerar med Arduino med RS485 används
 * Webbapplikationen styr relän istället för lysdioder
 * Det exekverbara programmet, databasen och webbservern körs på en Raspberry Pi 2
+* Byt ut kommunikationsprotokollet till Modbus
