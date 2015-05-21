@@ -29,6 +29,6 @@
 |Nr |Uppgift|Status|Kommentar|
 |---|-------|------|---------|
 |10|~~Automatisera testning i Visual Studio~~| |Övergått till manuella tester|
-|13|Lägg till en varning om Arduino inte kommunicerar med databasen| |Övergivet i väntan på Modbus och hårdvara|
-|14|Bekräfta från Arduino vilket läge som är satt| |Övergivet i väntan på Modbus och hårdvara|
-|18|Rensa bort alla MessageBox.Show i WPF appen och skicka istället ett mail vid fel för att förhindra att applikationen stoppar vid fel| |Övergivet i väntan på Modbus och hårdvara|
+|13|~~Lägg till en varning om Arduino inte kommunicerar med databasen~~| |Övergivet i väntan på Modbus och hårdvara|
+|14|~~Bekräfta från Arduino vilket läge som är satt~~| |Övergivet i väntan på Modbus och hårdvara|
+|18|~~Rensa bort alla MessageBox.Show i WPF appen och skicka istället ett mail vid fel för att förhindra att applikationen stoppar vid fel~~| |Övergivet i väntan på Modbus och hårdvara|
