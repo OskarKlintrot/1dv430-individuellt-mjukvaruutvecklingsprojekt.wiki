@@ -1,17 +1,10 @@
 ## Ej färdigt 
 |Nr |Uppgift|Status|Kommentar|
 |---|-------|------|---------|
-|6|Ta fram en webb-applikation som kommunicerar med databasen|Påbörjad| |
-|13|Ta fram ett grafiskt gränssnitt till ovanstående webb-appliaktion| | |
 |7|Skriv kravspecifikationen|Kontinuerligt| |
 |8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
-|12|Gör WPF-applikation "touch-vänlig"|Färdigt|Inga värden ska behöva skrivas in med tangentbordet|
-|13|Lägg till en varning om Arduino inte kommunicerar med databasen| |En sproc från webbapplikationer som kollar om allt är avstängt och en timer i WPF-appen som kontrollerar att Arduino sänder över värden|
-|14|Bekräfta från Arduino vilket läge som är satt| | |
 |16|Skriv och utför testfall|Kontinuerligt| |
-|17|Skapa en inloggning| |ASP.NET Identity|
-|18|Rensa bort alla MessageBox.Show i WPF appen och skicka istället ett mail vid fel för att förhindra att applikationen stoppar vid fel| | |
 |22|Vid borttagning av dubbletter, avrunda värden först| | |
 
 ## Färdigt
@@ -35,4 +28,7 @@
 ## Övergivet
 |Nr |Uppgift|Status|Kommentar|
 |---|-------|------|---------|
-|10|~~Automatisera testning i Visual Studio~~| |Övergivet|
+|10|~~Automatisera testning i Visual Studio~~| |Övergått till manuella tester|
+|13|Lägg till en varning om Arduino inte kommunicerar med databasen| |Övergivet i väntan på Modbus och hårdvara|
+|14|Bekräfta från Arduino vilket läge som är satt| |Övergivet i väntan på Modbus och hårdvara|
+|18|Rensa bort alla MessageBox.Show i WPF appen och skicka istället ett mail vid fel för att förhindra att applikationen stoppar vid fel| |Övergivet i väntan på Modbus och hårdvara|
