@@ -5,7 +5,8 @@
 |8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
 |16|Skriv och utför testfall|Kontinuerligt| |
-|22|Vid borttagning av dubbletter, avrunda värden först| | |
+|23|Integrera en kalender från Google på webb-applikationen| | |
+|24|Desktop-applikationen ska "lyssna" på en kalendern och sätta värmen till eller från utifrån vad som står i kalendern| | |
 
 ## Färdigt
 |Nr |Uppgift|Status|Kommentar|
@@ -32,3 +33,4 @@
 |13|~~Lägg till en varning om Arduino inte kommunicerar med databasen~~| |Övergivet i väntan på Modbus och hårdvara|
 |14|~~Bekräfta från Arduino vilket läge som är satt~~| |Övergivet i väntan på Modbus och hårdvara|
 |18|~~Rensa bort alla MessageBox.Show i WPF appen och skicka istället ett mail vid fel för att förhindra att applikationen stoppar vid fel~~| |Övergivet i väntan på Modbus och hårdvara|
+|22|~~Vid borttagning av dubbletter, avrunda värden först~~| |För stor kostnad i förhållandet till värdet|
