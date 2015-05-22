@@ -6,3 +6,4 @@
 |3|WPF|Avslutas appen precis vid avläsning av serieporten kastas ett fel då ett event fortfarande är triggat|Åtgärdad|Eventet tas bort innan porten stängs|
 |4|WPF|När appen startas ändras in kanalerna till rätt lägen|Åtgärdad| |
 |5|Web|Värdena i grafen hamnade huller och buller|Åtgärdad|Problem med att deploya på Azure's engelskspråkiga server map datum och tid|
+|6|Web|Menyn kollapsar för sent| | |
