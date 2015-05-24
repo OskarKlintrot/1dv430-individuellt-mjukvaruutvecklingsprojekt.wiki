@@ -15,7 +15,7 @@
 * [Iteration 5](Iterationsplan-5)
 * [Iteration 6](Iterationsplan-6)
 * [Iteration 7](Iterationsplan-7)
-* Iteration 8
+* [Iteration 8](Iterationsplan-8)
 
 ## Tidsrapporter
 * Sammanställning av tidsrapporter
@@ -28,7 +28,7 @@
 * [Tidsrapport Iteration 5](Iterationsplan-5#tidsrapport)
 * [Tidsrapport Iteration 6](Iterationsplan-6#tidsrapport)
 * [Tidsrapport Iteration 7](Iterationsplan-7#tidsrapport)
-* Tidsrapport Iteration 8
+* [Tidsrapport Iteration 8](Iterationsplan-8#tidsrapport)
 
 ## Testning
 * [Buggar](Bugs)
