@@ -5,7 +5,6 @@
 |8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
 |16|Skriv och utför testfall|Kontinuerligt| |
-|23|Integrera en kalender från Google på webbapplikationen| | |
 |24|Desktop-applikationen ska "lyssna" på en kalendern och sätta värmen till eller från utifrån vad som står i kalendern| | |
 
 ## Färdigt
@@ -25,6 +24,7 @@
 |19|Spara inställningarna när man stänger desktop-appen|Färdigt| |
 |20|Starta wpf-appen vid start av windows|Färdigt| |
 |21|Visa historiska data i form av en graf|Färdigt| |
+|23|Integrera en kalender från Google på webbapplikationen|Färdigt| |
 
 ## Övergivet
 |Nr |Uppgift|Status|Kommentar|
