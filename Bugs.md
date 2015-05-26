@@ -7,3 +7,5 @@
 |4|WPF|När appen startas ändras in kanalerna till rätt lägen|Åtgärdad| |
 |5|Web|Värdena i grafen hamnade huller och buller|Åtgärdad|Problem med att deploya på Azure's engelskspråkiga server map datum och tid|
 |6|Web|Menyn kollapsar för sent|Åtgärdad| |
+|7|Desktop|Namnen i databasen gjordes om till gemener|Åtgärdad| |
+|8|Inställningarna sparades inte om de sattes med hjälp av Reset|Åtgärdad| |
