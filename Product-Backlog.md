@@ -13,6 +13,7 @@
 |30|Koppla ihop Raspberry Pi med ett antal relän|I sommar| |
 |31|Få igång MS SQL Embedded på Raspberry Pi|I sommar| |
 |32|Använd Raspberry Pi som webserver åt webbapplikationen|I sommar| |
+|33|Använd Bootstrap för kalendern på webbapplikationen|I sommar| |
 
 ## Färdigt
 |Nr |Uppgift|Status|Kommentar|
