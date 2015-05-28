@@ -5,6 +5,8 @@
 | 2  | Upprätta kommunikation mellan desktop-applikationen och en databas | Implementerat | WPF-app till MS SQL Express |
 | 3  | Upprätta kommunikation mellan en webb-applikation och databasen    | Implementerat | WebForms-applikation | 
 | 4  | Publicera webb-applikationen                                       | Implementerat | Windows Azure Web Site |
+| 5  | Skapa grafer för historisk data                                    | Implementerat | Google Charts|
+| 6  | Integrera Google Calendar API för styrning av värmen               | Implementerat | Google Calendar API|
 
 ## Generella krav
 | Nr | Beskrivning | Status | Kommentar |
