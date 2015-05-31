@@ -5,7 +5,6 @@
 |8|Strukturera Wikin|Pågående| |
 |9|Håll dokumentationen uppdaterad|Kontinuerligt| |
 |16|Skriv och utför testfall|Kontinuerligt| |
-|25|Det ska gå att koppla från automatiken om man manuellt vill ändra värmen i ett rum|I sommar| |
 |26|Gör en admin-sida på webbapplikationen där man kommer åt bland annat uppdateringsfrekvensen|I sommar| |
 |27|Porta desktopappen till UWP och kör den på Raspberry Pi 2 med Windows 10 IoT Core|I sommar| |
 |28|Byt ut kommunikationen till Modbus|I sommar| |
@@ -14,6 +13,7 @@
 |31|Få igång MS SQL Embedded på Raspberry Pi|I sommar| |
 |32|Använd Raspberry Pi som webserver åt webbapplikationen|I sommar| |
 |33|Använd Bootstrap för kalendern på webbapplikationen|I sommar| |
+|34|Om det inte finns något i kalendern ska värmen stängas av i auto|I sommar| |
 
 ## Färdigt
 |Nr |Uppgift|Status|Kommentar|
@@ -34,6 +34,7 @@
 |21|Visa historiska data i form av en graf|Färdigt| |
 |23|Integrera en kalender från Google på webbapplikationen|Färdigt| |
 |24|Desktop-applikationen ska "lyssna" på en kalendern och sätta värmen till eller från utifrån vad som står i kalendern|Färdigt| |
+|25|Det ska gå att koppla från automatiken om man manuellt vill ändra värmen i ett rum|Färdigt| |
 
 ## Övergivet
 |Nr |Uppgift|Status|Kommentar|
