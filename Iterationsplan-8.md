@@ -23,3 +23,6 @@
 | |Summa| | |31.5|
 | |Tid sedan föregående iteration| | |117.5|
 | |Tid totalt i projektet| | |149|
+
+## Reflektion kring iteration 8
+Projektets sista iteration! Allt har gått bra och jag är nöjd med resultatet på mitt system. Kalendern är fullt ut integrerat med mitt projekt och det går nu att använda en kalender för att regla värmen! Layouten har också fallit på plats och överlag känns det som att projektet är redo för release 1.0. Nu återstår all dokumentation och presentation i nästa vecka.
