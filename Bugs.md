@@ -9,3 +9,4 @@
 |6|Web|Menyn kollapsar för sent|Åtgärdad| |
 |7|Desktop|Namnen i databasen gjordes om till gemener|Åtgärdad| |
 |8|Desktop|Inställningarna sparades inte om de sattes med hjälp av Reset|Åtgärdad| |
+|9|Desktop|Problem med att ansluta till Arduino|Åtgärdad|Problem med drivrutiner efter updatering|
