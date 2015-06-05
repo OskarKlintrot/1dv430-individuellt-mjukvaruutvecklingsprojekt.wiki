@@ -41,7 +41,6 @@
 * [Körbar version av webbapplikationen](http://heating.azurewebsites.net)
 * [Installationsfil för desktopapplikationen](https://github.com/1dv430/oklib08-project/raw/master/Documentation/SetupSpiderDesktopApp.msi)
 * KalenderID för kalendern som påverkar ovanstående program är: `ns3cluso7rngshk929nekqbllc@group.calendar.google.com`
-* Arkitektur och systemdesign
 * Demonstrationsfilm
 
 ***
