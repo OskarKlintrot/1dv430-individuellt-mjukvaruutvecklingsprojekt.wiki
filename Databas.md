@@ -6,9 +6,9 @@
 
 ## Exempeldata
 ### Room
-<img src="https://github.com/1dv430/oklib08-project/blob/master/Documentation/exampleRoom.png" height="48">
+<img src="https://github.com/1dv430/oklib08-project/blob/master/Documentation/exampleRoom.png" height="150">
 ### Temperature
-<img src="https://github.com/1dv430/oklib08-project/blob/master/Documentation/exampleTemp.png" height="48">
+<img src="https://github.com/1dv430/oklib08-project/blob/master/Documentation/exampleTemp.png" height="150">
 
 ## Diagram från MS SQL Server Management
 ![Database diagram](https://github.com/1dv430/oklib08-project/blob/master/Documentation/diagram.png)
