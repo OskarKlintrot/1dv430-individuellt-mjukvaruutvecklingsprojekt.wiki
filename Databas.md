@@ -6,9 +6,9 @@
 
 ## Exempeldata
 ### Room
-![Room](https://github.com/1dv430/oklib08-project/blob/master/Documentation/exampleRoom.png)
+<img src="https://github.com/1dv430/oklib08-project/blob/master/Documentation/exampleRoom.png" height="48">
 ### Temperature
-![Temperature](https://github.com/1dv430/oklib08-project/blob/master/Documentation/exampleTemp.png =250x24)
+<img src="https://github.com/1dv430/oklib08-project/blob/master/Documentation/exampleTemp.png" height="48">
 
 ## Diagram från MS SQL Server Management
 ![Database diagram](https://github.com/1dv430/oklib08-project/blob/master/Documentation/diagram.png)
