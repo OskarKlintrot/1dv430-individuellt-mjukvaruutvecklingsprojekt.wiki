@@ -9,3 +9,12 @@
 ![Temperature](https://github.com/1dv430/oklib08-project/blob/master/Documentation/exampleTemp.png)
 ## Diagram från MS SQL Server Management
 ![Database diagram](https://github.com/1dv430/oklib08-project/blob/master/Documentation/diagram.png)
+## Lagrade procedurer och triggers
+| Nr | Namn | Användningsområde | Kommentar |
+|----|------|-------------------|-----------|
+| 1 | ups_ReadLatestTemperature | Retunerar senaste temperaturerna |  SPROC |
+| 2 | ups_ReadRoom | Retunerar ett eller flera rum | SPROC |
+| 3 | ups_ReadTemperature | Retunerar en eller flera temperaturer för ett rum | SPROC |
+| 4 | usp_InsertTemperature | Lägger till en temperatur i databasen | SPROC |
+| 5 | usp_UpdateRoom | Uppdaterar ett rum i databasen | SPROC |
+| 6 | UpdateLastTemp | Uppdaterar Room med senast avlästa temperaturen för respektive rum | Trigger |
