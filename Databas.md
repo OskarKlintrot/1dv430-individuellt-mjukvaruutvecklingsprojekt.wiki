@@ -26,4 +26,4 @@
 ## Referentiell Intigritet
 | Relation | Relationstyp | RI | Delete | Update |
 |----------|--------------|:--:|--------|--------|
-| Room -> Temperature | 1:n | X |  No Action | No Action | 
+| Room -> Temperature | 1:n | X |  No Action | No Action |&#8658;
