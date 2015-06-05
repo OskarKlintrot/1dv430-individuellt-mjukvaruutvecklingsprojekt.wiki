@@ -2,13 +2,15 @@
 I dagsläget finns bra och stabila styrsystem för fastigheter som går att koppla upp mot internet. Problemet är att de är väldigt dyra och många gånger saknas möjlighet att logga vad som har hänt i systemet, till exempel temperatur och när element har satts igång. Detta projekt syftar till att ta fram en enkel grundmodell när det gäller hårdvaran och loggningen och att ta fram en mer omfattande modell när det kommer till själva gränssnittet för styrsystemet.
 
 ## Baskrav
-* Temperaturen ska gå att övervaka lokalt på en kiosk och på distans via webben
+* Temperaturen ska gå att övervaka lokalt på en kiosk och på distans via webben `OBS! Ingen övervakning har skapats för WPF-applikationen då den måste portas till UWP och anpassas för Windows 10 IoT Core`
 * Temperaturen ska loggas över tid
 * Diagram över temperaturen ska finnas tillgängliga
 * Systemet ska vara så enkelt att använda att även användare utan någon datorvana ska klara av att hantera gränssnittet
 * Gränssnittet ska se "analogt" ut med knappar och lampor
 * Gränssnittet ska presentera en layout över byggnaden där det tydligt ska visas i vilka rum som värmen är på
 * Vid omstart efter spänningsbortfall ska tidigare inställningar över vilka rum där värmen ska vara på vara sparade
+* Google Kalender ska gå att använda för att styra Arduino
+* Inloggning för att komma åt webbapplikationen
 
 ## Slutanvändare
 Projektet syftar till att ta fram en grundläggande modell som sedan ska skalas upp till flera olika temperaturnoder och flera funktioner ska läggas till, som möjlighet till timer och synkronisering med Google Calendar, för att sedan levereras till en kyrka i Moheda där den ska reglera värmen.
@@ -33,8 +35,6 @@ Att använda seriell kommunikation är väldigt enkelt tack vare biblioteken til
 * Enbart en (1) temperaturavläsning kommer göras, och temperaturgivaren läses av direkt av Arduino (alltså kommer inga noder att användas)
 
 ## Idéer för framtida implementationer 
-* Google Kalender ska gå att använda för att styra Arduino
-* Inloggning för att komma åt webbapplikationen
 * Flera noder som kommunicerar med Arduino med RS485 används
 * Webbapplikationen styr relän istället för lysdioder
 * Det exekverbara programmet, databasen och webbservern körs på en Raspberry Pi 2
