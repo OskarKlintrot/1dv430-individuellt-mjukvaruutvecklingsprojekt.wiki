@@ -39,7 +39,7 @@
 * [Källkod](https://github.com/1dv430/oklib08-project)
 * [Databas](Database)
 * [Körbar version av webbapplikationen](http://heating.azurewebsites.net)
-* [Installationsfil för desktopapplikationen](https://github.com/1dv430/oklib08-project/blob/master/Documentation/SetupSpiderDesktopApp.msi)
+* [Installationsfil för desktopapplikationen](https://github.com/1dv430/oklib08-project/raw/master/Documentation/SetupSpiderDesktopApp.msi)
 * Arkitektur och systemdesign
 * Demonstrationsfilm
 
