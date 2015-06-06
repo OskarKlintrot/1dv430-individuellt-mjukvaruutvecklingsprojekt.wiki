@@ -11,8 +11,8 @@
 | 6  | "Exit" avslutar programmet | Programmet avslutas | | X |
 | 7  | Värdena som kan ändras av användaren förblir sparade när användaren startar om applikationen | Värdena väljs automatiskt vid omstart av programmet | | X |
 | 8  | Programmet startar om automatiskt vid omstart av datorn, om användaren valt den inställningen | Applikationen startar automatiskt vid omstart av Windows | | X |
-| 9  | | | | - |
-| 10 | | | | - |
+| 9  | Vid tillagda händelser i kalendern ska värmen slås på i respektive rum. Vid borttagning ska värmen slås från | Värmen slås till och från | | X |
+| 10 | Manuell reglering ska fungera | Vid manuell reglering ändras värmen på så sätt som användaren önskar | | X |
 
 ### Webb
 | Test | Beskrivning | Önskat utfall | Kommentar | Aktuellt |
@@ -36,6 +36,7 @@
 | 1  | 2015-04-18 | |
 | 2  | 2015-04-21 | |
 | 3  | 2015-05-14 | |
+| 4  | 2015-06-06 | |
 
 #### Resultat
 | Nr | Test | Önskat utfall | Kommentar |
@@ -43,6 +44,7 @@
 | 1  | 1-6  | Ja | |
 | 2  | 1-6  | Ja | |
 | 3  | 1-8  | Ja | |
+| 4  | 1-10  | Ja | |
 
 ### Webb
 #### Datum
@@ -51,6 +53,7 @@
 | 1  | 2015-04-18 | |
 | 2  | 2015-04-23 | |
 | 3  | 2015-05-14 | |
+| 4  | 2015-06-06 | |
 
 #### Resultat
 | Nr | Test | Önskat utfall | Kommentar |
@@ -58,3 +61,4 @@
 | 1  | 1-2  | Ja | |
 | 2  | 1-2  | Ja | |
 | 3  | 1-3  | Ja | |
+| 4  | 1-3  | Ja | |
