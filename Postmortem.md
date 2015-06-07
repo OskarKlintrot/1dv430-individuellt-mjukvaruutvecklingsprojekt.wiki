@@ -9,7 +9,11 @@ Målet med detta projekt var att kunna reglera värmen i en fastighet via webben
 ## Inledning och bakgrund
 Inom ramarna för detta projekt byggdes ett system för att reglera värmen i en fastighet. Systemet består av fyra delar; en databas, en webbapplikation, en desktopapplikation och hårdvara. Databasen är en MS SQL 2014, webbapplikationen är skriven i ASP.NET 4.5 Web Forms, desktopapplikationen är skriven i Windows Presentation Foundation och hårdvaran består av en Arduino med 6 lysdioder.
 ### Webbapplikationen
-Webbapplikationen har tre sidor med möjlighet till att integrera med systemet. Den första är en kontrollpanel där användaren kan se vilka rum som värmen är till eller från i, temperaturen i de olika rummen samt om värmen regleras automatiskt eller manuellt. Om värmen regleras automatiskt så regleras temperaturen utifrån händelser i Google kalendern. Regleras värmen manuellt kan användaren själv ändra om värmen ska vara till eller från. Nästa sida presenterar historiska temperaturer för användaren. Först får användaren välja    
+Webbapplikationen har tre sidor med möjlighet till att integrera med systemet. Den första är en kontrollpanel där användaren kan se vilka rum som värmen är till eller från i, temperaturen i de olika rummen samt om värmen regleras automatiskt eller manuellt. Om värmen regleras automatiskt så regleras temperaturen utifrån händelser i Google kalendern. Regleras värmen manuellt kan användaren själv ändra om värmen ska vara till eller från. Nästa sida presenterar historiska temperaturer för användaren. Först får användaren välja vilka rum som vederbörande vill se temperaturer för, vilket tidsspann och vilken skala som ska användas. Därefter bekräftar användaren och webbapplikationen presenterar grafer med temperaturerna med hjälp av Google Charts. Graferna är interaktiva och användaren kan zooma och scrolla i graferna. På den sista sidan används [FullCalendar.io](http://FullCalendar.io) för att presentera en Google kalender så att kalendern som styr temperaturerna är lätt tillgänglig.
+### Desktopapplikationen
+Kommunikationen med Arduino och Google kalendar sköter desktopapplikationen. Den uppdaterar även databasen med temperaturer från Arduino samt styr värmeregleringen utifrån kalendern. Applikationen är enkel och avskalad och består bara av några få inställningar, som hur långt före ett event som värmen ska sättas på, och två textrutor där man kan se vad som läses av på serieporten och vad som finns i kalendern.
+### Databasen
+
 
 ## Positiva erfarenheter
 
