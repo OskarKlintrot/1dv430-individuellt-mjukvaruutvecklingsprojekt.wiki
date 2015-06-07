@@ -1,5 +1,5 @@
 # Värmereglering
-###av Oskar Klintrot 2015-06-07
+### av Oskar Klintrot 2015-06-07
 ## Abstrakt
 Målet med detta projekt var att kunna reglera värmen i en fastighet via webben, dels med hjälp av en webbapplikation och dels med hjälp av en Google kalender. Genomförandet har varit i form av ett proof of concept, systemet har alltså inte installerats och driftsatts skarpt. Målet nåddes genom att en webbapplikation kommunicerade med en databas och en desktopapplikation som kommunicerade med dito databas, en Google kalender och med hårdvaran i form av en Arduino. Projektet var helt klar genomförbart, även om hårdvaran med fördel borde gå att byta ut mot en Raspberry Pi 2 när Windows 10 IoT Core släpps.
 #### Nyckelord
@@ -28,5 +28,7 @@ Det främsta negativa erfarenheten har varit att arbeta och studera heltid samti
 
 En annan utmaning jag har haft och inte lyckats speciellt bra med är att bryta ner stora uppgifter i mindre delar och planera tiden utifrån de mindre delarna. Praktexemplet var implementeringen av graferna, det visade sig innehålla mycket mer än jag förväntat mig och istället för ~5 timmar som jag hade planerat tog det en dryg vecka att få till.
 
-## Sammanfattning
+En tredje svaghet i mitt projekt har varit att jag borde ha lagt ännu mer tid på att strukturera upp koden snyggt och bra och få den välkommenterad. Främst borde jag ha använt mig av mindre metoder i min kod och eventuellt delat upp den i mindre klasser också.
 
+## Sammanfattning
+Sammanfattningsvis har det varit ett otroligt roligt och givande projekt, även om jag önskar att jag hade kunnat lägga ner betydligt mer tid än jag gjort och därmed kunnat lära mig så mycket mer. Men jag har klarat av högriskkraven tack vare fokus på målet och god användning av dokumentationen och fått till ett bra och stabilt system. Nu ser jag fram emot nästa termin då jag kommer vara tjänstledig för studier!
