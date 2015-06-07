@@ -1,10 +1,6 @@
 ## Ej färdigt 
 |Nr |Uppgift|Status|Kommentar|
 |---|-------|------|---------|
-|7|Skriv kravspecifikationen|Kontinuerligt| |
-|8|Strukturera Wikin|Pågående| |
-|9|Håll dokumentationen uppdaterad|Kontinuerligt| |
-|16|Skriv och utför testfall|Kontinuerligt| |
 |26|Gör en admin-sida på webbapplikationen där man kommer åt bland annat uppdateringsfrekvensen|I sommar| |
 |27|Porta desktopappen till UWP och kör den på Raspberry Pi 2 med Windows 10 IoT Core|I sommar| |
 |28|Byt ut kommunikationen till Modbus|I sommar| |
@@ -34,6 +30,10 @@
 |23|Integrera en kalender från Google på webbapplikationen|Färdigt| |
 |24|Desktop-applikationen ska "lyssna" på en kalendern och sätta värmen till eller från utifrån vad som står i kalendern|Färdigt| |
 |25|Det ska gå att koppla från automatiken om man manuellt vill ändra värmen i ett rum|Färdigt| |
+|7|Skriv kravspecifikationen|Färdigt| |
+|8|Strukturera Wikin|Färdigt| |
+|9|Håll dokumentationen uppdaterad|Färdigt| |
+|16|Skriv och utför testfall|Färdigt| |
 
 ## Övergivet
 |Nr |Uppgift|Status|Kommentar|
