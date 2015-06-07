@@ -19,7 +19,7 @@
 |…|…|…|…|…|
 | |Summa| | |15|
 | |Tid sedan föregående iteration| | |63.5|
-| |Tid totalt i projektet| | | |
+| |Tid totalt i projektet| | |78.5|
 
 ## Reflektion kring iteration 4
 Iteration 4 har varit en total katastrof. Veckan var mycket tuff "privat", eller vad man nu ska kalla arbetet som gör att jag kan betala mat och hyra under tiden jag studerar. En tidigare konflikt nådde något av en kulmen då vissa individer inom organisation tydligen är ofelbara och kritik leder till hot och repressalier från arbetsgivarens sida. En inte alltför sund kultur och jag ser otroligt mycket fram emot att få göra min sista dag i augusti inför min studieledighet nästa läsår. I förra veckan kom dessutom besked om att halva verket ska läggas ner på grund av dålig ekonomi (vilket förvisso inte var någon överraskning men likväl ett tufft besked) i förtid. Sen fick jag dessutom arbeta skift halva veckan fram till klockan 23.00 på fredag, vilket inte direkt gjorde att orken till att plugga ökade. Kort och gott, en riktig jävla skitvecka som ledde till pinsamt få timmars studerande.
