@@ -31,4 +31,6 @@ En annan utmaning jag har haft och inte lyckats speciellt bra med är att bryta 
 En tredje svaghet i mitt projekt har varit att jag borde ha lagt ännu mer tid på att strukturera upp koden snyggt och bra och få den välkommenterad. Främst borde jag ha använt mig av mindre metoder i min kod och eventuellt delat upp den i mindre klasser också.
 
 ## Sammanfattning
-Sammanfattningsvis har det varit ett otroligt roligt och givande projekt, även om jag önskar att jag hade kunnat lägga ner betydligt mer tid än jag gjort och därmed kunnat lära mig så mycket mer. Men jag har klarat av högriskkraven tack vare fokus på målet och god användning av dokumentationen och fått till ett bra och stabilt system. Nu ser jag fram emot nästa termin då jag kommer vara tjänstledig för studier!
+Sammanfattningsvis har det varit ett otroligt roligt och givande projekt, även om jag önskar att jag hade kunnat lägga ner betydligt mer tid än jag gjort och därmed kunnat lära mig så mycket mer. Men jag har klarat av högriskkraven tack vare fokus på målet och god användning av dokumentationen och fått till ett bra och stabilt system. I framtiden hoppas jag kunna implementera en admin-sida på webbapplikationen, porta WPF-applikationen till UWP för att kunna köra den på Windows 10 IoT Core samt få igång en databas och webserver på en Rasberry Pi 2 och köra hela systemet därifrån.
+
+Nu ser jag fram emot nästa termin då jag kommer vara tjänstledig för studier! Glad sommar!
