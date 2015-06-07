@@ -9,7 +9,7 @@ Målet med detta projekt var att kunna reglera värmen i en fastighet via webben
 ## Inledning och bakgrund
 Inom ramarna för detta projekt byggdes ett system för att reglera värmen i en fastighet. Systemet består av fyra delar; en databas, en webbapplikation, en desktopapplikation och hårdvara. Databasen är en MS SQL 2014, webbapplikationen är skriven i ASP.NET 4.5 Web Forms, desktopapplikationen är skriven i Windows Presentation Foundation och hårdvaran består av en Arduino med 6 lysdioder.
 ### Webbapplikationen
-Webbapplikationen har tre sidor med möjlighet till att integrera med systemet. Den första är en kontrollpanel där användaren kan se vilka rum som värmen är till eller från i, temperaturen i de olika rummen samt om värmen regleras automatiskt eller manuellt. Om värmen regleras automatiskt så 
+Webbapplikationen har tre sidor med möjlighet till att integrera med systemet. Den första är en kontrollpanel där användaren kan se vilka rum som värmen är till eller från i, temperaturen i de olika rummen samt om värmen regleras automatiskt eller manuellt. Om värmen regleras automatiskt så regleras temperaturen utifrån händelser i Google kalendern. Regleras värmen manuellt kan användaren själv ändra om värmen ska vara till eller från. Nästa sida presenterar historiska temperaturer för användaren. Först får användaren välja    
 
 ## Positiva erfarenheter
 
