@@ -23,7 +23,9 @@ Arbetet med projektet har flutit på relativt bra under kursens gång. En viktig
 Jag har också haft god hjälp av dokumentationen. Jag har lyckats planera lagom mycket för att veta vad jag ska göra och vad som behöver implementeras och vilka buggar jag ska gå tillbaka och ta tag i om jag inte hunnit fixa dem direkt när jag upptäckte dem. Jag har däremot aktat mig för att ägna dokumentationen för stor del av min tid, något som annars är lätt men som går ut över implementationen av systemet.
 
 ## Negativa erfarenheter
+Det främsta negativa erfarenheten har varit att arbeta och studera heltid samtidigt. De dagarna jag har arbetat på min ordinarie skiftperiod har jag knappt gjort något alls, det har varit en tillräckligt stor utmaning att hålla mig vaken. Det har gjort att jag inte alls kunnat lägga ner så många timmar som jag hade önskat och därmed inte heller kunnat ta projektet så långt som jag hade velat. Den främsta biten jag önskar jag hade kunnat lägga ner tid på är att ha gjort kontrollpanelen helt med JavaScript och uppdaterat den kontinuerligt med AJAX-anrop, så som jag gjort med graferna (som jag dock inte uppdaterar kontinuerligt). En annan snygg sak hade varit att få till det så att eventet som triggat värmen skrivs ut i samband med rummet. 
 
+En annan
 
 ## Sammanfattning
 
