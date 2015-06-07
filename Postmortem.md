@@ -13,7 +13,7 @@ Webbapplikationen har tre sidor med möjlighet till att integrera med systemet. 
 ### Desktopapplikationen
 Kommunikationen med Arduino och Google kalendar sköter desktopapplikationen. Den uppdaterar även databasen med temperaturer från Arduino samt styr värmeregleringen utifrån kalendern. Applikationen är enkel och avskalad och består bara av några få inställningar, som hur långt före ett event som värmen ska sättas på, och två textrutor där man kan se vad som läses av på serieporten och vad som finns i kalendern.
 ### Databasen
-
+I databasen lagras temperaturerna samt rummen. Det som sparas om rummen är namn, senast avlästa temperatur, om värmen ska vara till eller från samt om värmen ska regleras automatiskt eller inte. Databasen beskrivs mer i detalj [här](Databas).
 
 ## Positiva erfarenheter
 
