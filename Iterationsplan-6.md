@@ -19,8 +19,8 @@
 |9|Skriv iterationsplan 7 och reflektera kring iteration 6| |1|1|
 |…|…|…|…|…|
 | |Summa| |16|16|
-| |Tid sedan föregående iteration| | |77.5|
-| |Tid totalt i projektet| | |93.5|
+| |Tid sedan föregående iteration| | |92.5|
+| |Tid totalt i projektet| | |108.5|
 
 ## Reflektion kring iteration 6
 Äntligen! Visningen av historiska datan är färdigt! Det var mycket som skulle göras men det blev bra till slut. När jag skulle implementera att wpf-applikationen skulle skicka iväg ett mail vid problem insåg jag att det är främst vid kommunikationsfel som det är användbart men det är ingen mening med att implementera innan jag har gått över till Modbus för kommunikationen, vilket ligger utanför ramarna för den här kursen. Istället gick jag tillbaka och betade av lite från tidigare iterationer som jag inte hann med när tiden för historiken flög iväg. Nu startar applikationen vid start av Windows och inställningarna man gör sparas när man stänger ner appen.
