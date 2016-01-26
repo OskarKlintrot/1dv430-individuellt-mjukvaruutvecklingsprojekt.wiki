@@ -1,4 +1,4 @@
-* [Postmortem - Slutrapport](Postmortem)
+﻿* [Postmortem - Slutrapport](Postmortem)
 * [Projektvision](Projektvision)
 * [Kravspecifikation](Kravspecifikation)
 
